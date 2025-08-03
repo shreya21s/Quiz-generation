@@ -1,0 +1,43 @@
+1: [
+      { title: "JavaScript Basics", embedUrl: "https://www.youtube.com/embed/YJyXfjbBmc8" },
+      { title: "Understanding Promises", embedUrl: "https://www.youtube.com/embed/frK972EBj38" },
+      { title: "ES6 Features", embedUrl: "https://www.youtube.com/embed/yubzJw0uiE4" },
+      { title: "Closures in JS", embedUrl: "https://www.youtube.com/embed/SSo_EIwHSd4" },
+      { title: "Prototypal Inheritance", embedUrl: "https://www.youtube.com/embed/ZE2HxTmxfrI" }
+    ],
+    2: [
+      { title: "Event Loop", embedUrl: "https://www.youtube.com/embed/HYmVPhO_CRw" },
+      { title: "Asynchronous JS", embedUrl: "https://www.youtube.com/embed/HJp8NP1HOn8" },
+      { title: "Async/Await", embedUrl: "hhttps://www.youtube.com/embed/M988_fsOSWo" },
+      { title: "Callback Hell", embedUrl: "https://www.youtube.com/embed/xvo_m_r2ubg" },
+      { title: "Web Workers", embedUrl: "https://www.youtube.com/embed/BL5vUVQvmX4" }
+    ],
+    3: [
+      { title: "Node.js Crash Course", embedUrl: "https://www.youtube.com/embed/Zoz9gvhLgpM" },
+      { title: "Building APIs", embedUrl: "https://www.youtube.com/embed/kWQ84S13-hw" },
+      { title: "Express Middleware", embedUrl: "https://www.youtube.com/embed/fRV6cGXVQ4I" },
+      { title: "MongoDB with Node", embedUrl: "https://www.youtube.com/embed/HneatE69814" },
+      { title: "Authentication in Node", embedUrl: "https://www.youtube.com/embed/zVqczFZr124" }
+    ],
+    4: [
+      { title: "HTML & CSS Basics", embedUrl: "https://www.youtube.com/embed/93E_GzvpMA0" },
+      { title: "Responsive Design", embedUrl: "https://www.youtube.com/embed/Y177TCUc4g0" },
+      { title: "CSS Grid Layout", embedUrl: "https://www.youtube.com/embed/wBWiqssisuQ" },
+      { title: "Flexbox Tutorial", embedUrl: "https://www.youtube.com/embed/40DSxuI9vXA" },
+      { title: "Semantic HTML", embedUrl: "https://www.youtube.com/embed/4Z4hEq7hyC8" }
+    ],
+    5: [
+      { title: "Frontend Tools", embedUrl: "https://www.youtube.com/embed/NNQLJcJEzv0" },
+      { title: "CSS Animations", embedUrl: "https://www.youtube.com/embed/1YyAzVmP9xQ" },
+      { title: "Webpack Tutorial", embedUrl: "https://www.youtube.com/embed/BAI91qOmaSs" },
+      { title: "Babel Explained", embedUrl: "https://www.youtube.com/embed/SSo_EIwHSd4" },
+      { title: "SASS/SCSS Basics", embedUrl: "https://www.youtube.com/embed/PuAbqwTDeh0" }
+    ]
+  };
+  
+  
+
+
+  const videos = playlistVideos[id] || [];
+  res.render('playlist', { videos });
+});
